@@ -14,12 +14,12 @@
     "lint": "backstage-cli package lint"
   },
   "dependencies": {
-    "@backstage-community/plugin-announcements": "^2.5.0",
     "@backstage/cli": "^0.36.0",
     "@backstage/core-compat-api": "^0.5.9",
     "@backstage/core-components": "^0.18.8",
     "@backstage/core-plugin-api": "^1.12.4",
     "@backstage/frontend-defaults": "^0.5.0",
+    "@backstage/frontend-dynamic-feature-loader": "^0.1.10",
     "@backstage/frontend-plugin-api": "^0.15.0",
     "@backstage/integration-react": "^1.2.16",
     "@backstage/plugin-api-docs": "^0.13.5",

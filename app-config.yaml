@@ -17,6 +17,9 @@ app:
         config:
           path: /
 
+dynamicPlugins:
+  rootDirectory: dynamic-plugins-root
+
 organization:
   name: My Company
 

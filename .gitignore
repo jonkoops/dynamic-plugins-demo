@@ -33,6 +33,7 @@ node_modules/
 # Build output
 dist
 dist-types
+dynamic-plugins-root
 
 # Temporary change files created by Vim
 *.swp

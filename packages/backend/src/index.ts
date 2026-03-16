@@ -7,6 +7,7 @@
  */
 
 import { createBackend } from '@backstage/backend-defaults';
+import { dynamicPluginsFeatureLoader } from '@backstage/backend-dynamic-feature-service';
 
 const backend = createBackend();
 
@@ -63,7 +64,7 @@ backend.add(import('@backstage/plugin-kubernetes-backend'));
 backend.add(import('@backstage/plugin-notifications-backend'));
 backend.add(import('@backstage/plugin-signals-backend'));
 
-// announcements plugin
-backend.add(import('@backstage-community/plugin-announcements-backend'));
+// enable dynamic plugins support
+backend.add(dynamicPluginsFeatureLoader);
 
 backend.start();
